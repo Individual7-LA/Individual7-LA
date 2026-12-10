@@ -7,7 +7,5 @@ My projects focus on making it easier to succeed in any context. I research **lo
 **Projects**
 - **ZFQ** · zip-friendly quantization with a C engine that matches llama.cpp's output *(in progress)*
 - **Organismic AI** · an organism-inspired mind that learns from feelings (hormones and transmitters) and memory *(private)*
-- **Cygni** · lets local and cloud AIs research together in one shared doc and get better results than a single bigger AI *(coming soon) *
-- **Prepper's Buddy** · answers from Wikipedia offline on a weak computer, an easy knowledge base for disasters *(coming soon)*
-- **AgRover Prototypes** · salvage robotics, moving to custom PCBs and real body design once Hack Club grants come in *(coming soon)*
-- **CivilGuide** · a Rise of Kingdoms inspired app with picture tutorials, from getting clean water to making vinegar, nails and voltaic piles *(coming soon)*
+  
+**Coming soon:** Cygni (AI research teams) · Prepper's Buddy (offline Wikipedia AI) · AgRover (farm robots) · CivilGuide (survival skill tutorials)
