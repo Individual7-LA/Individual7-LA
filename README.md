@@ -8,4 +8,4 @@ My projects focus on making it easier to succeed in any context. I research **lo
 - **ZFQ** · zip-friendly quantization with a C engine that matches llama.cpp's output *(in progress)*
 - **Organismic AI** · an organism-inspired mind that learns from feelings (hormones and transmitters) and memory *(private)*
   
-**Coming soon:** Cygni (AI research teams) · Prepper's Buddy (offline Wikipedia AI) · AgRover (farm robots) · CivilGuide (survival skill tutorials)
+**Coming soon:** Cygni (AI research teams) · Prepper's Buddy (offline Wikipedia AI) · AgRover (farm robots) · CivilGuide (Image based survival tutorial app)
