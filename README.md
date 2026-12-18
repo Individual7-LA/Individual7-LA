@@ -4,4 +4,4 @@ Self-taught builder from Mississippi · Making AI run on cheap laptops · Making
 
 [Homepage](https://individual7-la.github.io/Homepage/) · [Email](mailto:jacksoncole4476@gmail.com)
 
-My research/projects focus on **AI Efficiency**, **AI In Robotics**, and **My Organismic AI Framework**, spanning from PCB design to Quantizers.
+My research/projects focus on **AI Efficiency**, **AI In Robotics**, and **My Organismic AI Experiments**, spanning from PCB design to Quantizers.
